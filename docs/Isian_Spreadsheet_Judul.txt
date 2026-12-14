@@ -1,0 +1,13 @@
+DATA PENDAFTARAN JUDUL UAS KECERDASAN BUATAN 2026
+Link Google Sheets Dosen:
+https://docs.google.com/spreadsheets/d/1ozgl_w6ID-q7eUfFAcJ6z_QlAMY4bWUFqx0-Xxzm5tQ/edit?usp=sharing
+
+Anggota 1 : 243107030100 - Noor Achmad Rozaq Ramdhani
+Anggota 2 : 243107030072 - Shofwan Ali Santosa
+Prodi/Kelas: MI / 3 C,D
+Topik AI  : Klasifikasi Citra (CNN - MobileNetV2)
+Platform  : Aplikasi Android (Kotlin + TensorFlow Lite Lokal)
+
+Opsi Judul (pilih salah satu saat mengisi spreadsheet):
+1. StyleMatch AI: Aplikasi Android Klasifikasi Jenis Pakaian dan Rekomendasi Mix & Match Outfit Berbasis Convolutional Neural Network (MobileNetV2)
+2. Rancang Bangun Aplikasi Android Klasifikasi Jenis Pakaian dan Rekomendasi Mix & Match Outfit Menggunakan CNN MobileNetV2

@@ -1,0 +1,22 @@
+# Android & Gradle
+android/.gradle/
+android/local.properties
+android/.idea/
+android/*.iml
+android/build/
+android/app/build/
+android/.kotlin/
+android/captures/
+android/.cxx/
+
+# Python / Colab temporary outputs
+colab/clothing-dataset-small/
+colab/outputs/saved_model_stylematch/
+colab/*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Catatan pribadi presentasi (tetap tersimpan lokal, tidak di-push ke GitHub)
+docs/Outline_Slide_Presentasi_10Menit.md
