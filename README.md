@@ -1,6 +1,6 @@
 # StyleMatch AI — Klasifikasi Jenis Pakaian & Rekomendasi *Mix & Match* Outfit (CNN + Android)
 
-Proyek Ujian Akhir Semester (UAS)  Mata Kuliah **Kecerdasan Buatan** (Prodi/Kelas: MI / 3 C,D).
+Proyek Ujian Akhir Semester (UAS)  Mata Kuliah **Kecerdasan Buatan** (Prodi/Kelas: MI / 3).
 
 ## Identitas Kelompok
 
@@ -47,9 +47,10 @@ Notebook Google Colab [`colab/StyleMatch_CNN_Training.ipynb`](colab/StyleMatch_C
 2. **Model B (Utama):** Transfer Learning **MobileNetV2** (pre-trained ImageNet, 2.423.242 parameter) dengan 2 tahap (*Feature Extraction* + *Fine-Tuning* lapisan atas). Dipilih untuk Android karena arsitektur *Depthwise Separable Convolution* dan *Inverted Residual Bottleneck* menghasilkan ukuran `.tflite` ringan (**9,11 MB**) dan inferensi cepat di ponsel.
 
 ### Hasil Evaluasi pada Test Set (372 Citra Baru)
-| Model | Test Accuracy | Macro Precision | Macro Recall | Macro F1-Score |
-| :--- | :---: | :---: | :---: | :---: |
-| **Model A: Baseline Custom CNN** | 18,82% | 15,86% | 17,00% | 13,90% |
+
+| Model                                                 |  Test Accuracy  | Macro Precision |   Macro Recall   |  Macro F1-Score  |
+| :---------------------------------------------------- | :--------------: | :--------------: | :--------------: | :--------------: |
+| **Model A: Baseline Custom CNN**                |      18,82%      |      15,86%      |      17,00%      |      13,90%      |
 | **Model B: MobileNetV2 (Transfer + Fine-Tune)** | **91,13%** | **88,80%** | **91,39%** | **89,84%** |
 
 Dokumentasi grafik lengkap tersimpan di [`docs/hasil_evaluasi/`](docs/hasil_evaluasi/).
